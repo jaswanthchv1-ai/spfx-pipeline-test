@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-pipeline-test-client-side-solution",
+    "id": "d696db04-780b-47e4-8131-9eba01051e75",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-pipeline-test description"
+      },
+      "longDescription": {
+        "default": "spfx-pipeline-test description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-pipeline-test Feature",
+        "description": "The feature that activates elements of the spfx-pipeline-test solution.",
+        "id": "0214ac65-18bb-48e8-a3cf-71f0e148497d",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-pipeline-test.sppkg"
+  }
+}

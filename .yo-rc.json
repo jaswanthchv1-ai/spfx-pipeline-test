@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.23.5",
+    "sdksVersions": {},
+    "version": "1.24.1",
+    "libraryName": "spfx-pipeline-test",
+    "libraryId": "d696db04-780b-47e4-8131-9eba01051e75",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-pipeline-test",
+    "solutionShortDescription": "spfx-pipeline-test description",
+    "skipFeatureDeployment": true,
+    "componentType": "webpart"
+  }
+}
