@@ -19,5 +19,5 @@ jobs:
           path: sharepoint/solution/*.sppkg
       - run: npm install -g @pnp/cli-microsoft365
       - run: m365 login --authType certificate --certificateBase64Encoded "${{ secrets.CERT_BASE64 }}" --password "${{ secrets.CERT_PASSWORD }}" --appId "${{ secrets.CLIENT_ID }}" --tenant "${{ secrets.TENANT_ID }}"
-      - run: m365 spo app add --filePath sharepoint/solution/spfx-pipeline-test.sppkg --appCatalogUrl "${{ secrets.APP_CATALOG_URL }}" --overwrite
+      - run: m365 spo app add --filePath sharepoint/solution/spfx-pipeline-test.sppkg --appCatalogUrl "${{ secrets.APP_CATALOG_URL }}" --overwrite --debug
       - run: m365 spo app deploy --name spfx-pipeline-test.sppkg --appCatalogUrl "${{ secrets.APP_CATALOG_URL }}"
